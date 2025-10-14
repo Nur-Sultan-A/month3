@@ -77,9 +77,8 @@ def main(page: ft.Page):
     
     def sort_by_name(e):
         greeting_history.sort(
-        key=lambda x: x.split("Name: ")[1].split(" - ")[0].lower()
-        if "Name:" in x else x
-        )
+        key=lambda i: i.split("Name: ")[1].split(" - ")[0]
+        if "Name:" in i else i)
         history_text.value = "historya privetstviy:\n" + "\n".join(greeting_history)
         page.update()
 
