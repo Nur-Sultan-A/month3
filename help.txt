@@ -34,3 +34,45 @@ sudo apt update
  
  7) Уставнока доп библиотеки 
      sudo apt install libmpv1
+
+
+
+
+     pwd — показать текущую директорию.
+ls — вывести список файлов и папок.
+ls -a — показать скрытые файлы (начинаются с .).
+ls -la — показать права файлов.
+python3 --version — посмотреть версию python.
+cd <путь> — перейти в директорию.
+cd .. — шаг назад.
+cd ../.. — два шага назад.
+mkdir <имя> — создать папку.
+touch <файл> — создать пустой файл.
+nano <имя>  — открыть файл.
+rm <файл> — удалить файл.
+rm -r <папка> — удалить папку и её содержимое.
+sudo apt update — обновить список пакетов.
+sudo apt install python3-venv — установить программу.
+python3 -m venv venv — создать виртуальную среду (venv).
+source venv/bin/activate — активировать venv (linux, mac).
+source venv/Scripts/activate — активировать venv (windows).
+
+Python version check:
+python3 --version
+ python3.11 --version
+
+Python installation:
+sudo apt install python3
+
+venv create:
+python3 -m venv venv
+
+Activation venv:
+source venv/bin/activate
+
+Deactivation venv:
+deactivate
+
+Flet install:
+pip install flet[all]
+
